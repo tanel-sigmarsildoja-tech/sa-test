@@ -44,13 +44,13 @@ Kirjelda vähemalt **6 leitud probleemi**.
 - Kuidas kontrollisin pärast parandust:ega ei annagi, mul pole siin varianti ketas täis toppida
 
 ## Probleem 5
-- Skript:
-- Mida skript näiliselt tegi:
-- Mis oli tegelikult vale:
-- Kuidas vea avastasin:
-- Millise käsuga kontrollisin:
-- Parandus:
-- Kuidas kontrollisin pärast parandust:
+- Skript:service_check.sh
+- Mida skript näiliselt tegi:kas töötab
+- Mis oli tegelikult vale:näitab kas on paigaldatud üldse
+- Kuidas vea avastasin:sees kirjas
+- Millise käsuga kontrollisin:-
+- Parandus:ümberkirjutus
+- Kuidas kontrollisin pärast parandust:-
 
 ## Probleem 6
 - Skript:
@@ -62,6 +62,6 @@ Kirjelda vähemalt **6 leitud probleemi**.
 - Kuidas kontrollisin pärast parandust:
 
 ## Uus funktsionaalsus
-- Mida lisasin:
-- Kuidas käivitada:
-- Kuidas kontrollisin, et tulemus on õige:
+- Mida lisasin:probleem 4
+- Kuidas käivitada:probleem 4
+- Kuidas kontrollisin, et tulemus on õige:probleem 4
