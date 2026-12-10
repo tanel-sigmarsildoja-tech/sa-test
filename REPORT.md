@@ -35,13 +35,13 @@ Kirjelda vähemalt **6 leitud probleemi**.
 - Kuidas kontrollisin pärast parandust:bash backup.sh
 
 ## Probleem 4
-- Skript:
-- Mida skript näiliselt tegi:
-- Mis oli tegelikult vale:
-- Kuidas vea avastasin:
-- Millise käsuga kontrollisin:
-- Parandus:
-- Kuidas kontrollisin pärast parandust:
+- Skript:disk_check.sh
+- Mida skript näiliselt tegi:näitas % kettakasutusest
+- Mis oli tegelikult vale:näitab hoopis available ruumi ja annab vale infot
+- Kuidas vea avastasin:failis endas kirjas
+- Millise käsuga kontrollisin:-
+- Parandus:terve asi ümber kirjutatud ja uus funktsionaalsus lisatud
+- Kuidas kontrollisin pärast parandust:ega ei annagi, mul pole siin varianti ketas täis toppida
 
 ## Probleem 5
 - Skript:
