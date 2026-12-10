@@ -53,13 +53,13 @@ Kirjelda vähemalt **6 leitud probleemi**.
 - Kuidas kontrollisin pärast parandust:-
 
 ## Probleem 6
-- Skript:
-- Mida skript näiliselt tegi:
-- Mis oli tegelikult vale:
-- Kuidas vea avastasin:
-- Millise käsuga kontrollisin:
-- Parandus:
-- Kuidas kontrollisin pärast parandust:
+- Skript:system_info.sh
+- Mida skript näiliselt tegi:andis süsteemiinfot
+- Mis oli tegelikult vale:host ja whoami vahetuses, uptime andis hoopis tänase päeva, mem andis hoopis swapi, versioon andis arhitektuuri mitte kerneli
+- Kuidas vea avastasin:jooksutasin skripti
+- Millise käsuga kontrollisin:bash system_info.sh
+- Parandus:kõige lihtsam vast, paar asja ära vahetada
+- Kuidas kontrollisin pärast parandust:jooksutasin skripti
 
 ## Uus funktsionaalsus
 - Mida lisasin:probleem 4
